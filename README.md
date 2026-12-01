@@ -13,8 +13,6 @@ It uses only the Python standard library, so there is nothing to install.
 
 ## Quick start
 
-You need Python 3.10 or newer. Open a terminal in the project folder and run:
-
 ```
 python main.py
 ```
@@ -46,18 +44,6 @@ Correct!
 
 You scored 2 out of 3 in 0 seconds.
 Best score so far: 2 (1 round played)
-```
-
-## Add your own questions
-
-Each question is an object in the list. `hint` is optional.
-
-```json
-{
-  "text": "Which keyword starts a loop over a list?",
-  "answers": ["for"],
-  "hint": "It is a short word."
-}
 ```
 
 ## Run the tests

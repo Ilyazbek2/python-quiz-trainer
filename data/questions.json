@@ -1,0 +1,83 @@
+[
+  {
+    "text": "Which function shows text on the screen?",
+    "answers": ["print", "print()"],
+    "hint": "You use it in your very first program."
+  },
+  {
+    "text": "What does len('python') give?",
+    "answers": ["6"],
+    "hint": "Count the letters."
+  },
+  {
+    "text": "Which keyword starts the definition of a function?",
+    "answers": ["def"]
+  },
+  {
+    "text": "What does [10, 20, 30][-1] give?",
+    "answers": ["30"],
+    "hint": "Minus one means the last item."
+  },
+  {
+    "text": "Which symbol starts a comment?",
+    "answers": ["#"]
+  },
+  {
+    "text": "What type of value is 3.14?",
+    "answers": ["float"]
+  },
+  {
+    "text": "What does 2 ** 3 give?",
+    "answers": ["8"],
+    "hint": "Two times itself three times."
+  },
+  {
+    "text": "Which list method adds an item to the end?",
+    "answers": ["append", "append()", ".append"],
+    "hint": "It starts with the letter a."
+  },
+  {
+    "text": "What does 10 // 3 give?",
+    "answers": ["3"],
+    "hint": "Whole division: no decimals."
+  },
+  {
+    "text": "What does 10 % 3 give?",
+    "answers": ["1"],
+    "hint": "It is the remainder."
+  },
+  {
+    "text": "Which keyword catches an error after try?",
+    "answers": ["except"]
+  },
+  {
+    "text": "Which keyword turns a function into a generator?",
+    "answers": ["yield"],
+    "hint": "It gives a value and pauses."
+  },
+  {
+    "text": "What is the first index of a list?",
+    "answers": ["0", "zero"]
+  },
+  {
+    "text": "Which built-in function tells the type of a value?",
+    "answers": ["type", "type()"]
+  },
+  {
+    "text": "True or False: 'a' in 'cat'",
+    "answers": ["true"]
+  },
+  {
+    "text": "What does 'py' * 3 give?",
+    "answers": ["pypypy"]
+  },
+  {
+    "text": "What does bool('') give: True or False?",
+    "answers": ["false"],
+    "hint": "An empty text counts as nothing."
+  },
+  {
+    "text": "Which keyword leaves a loop at once?",
+    "answers": ["break"]
+  }
+]

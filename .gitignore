@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# PyCharm and VS Code
+.idea/
+.vscode/
+
+# the results of your own games
+history.json
